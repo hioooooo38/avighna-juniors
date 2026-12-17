@@ -1,0 +1,2 @@
+# avighna-juniors
+scoring apllication
